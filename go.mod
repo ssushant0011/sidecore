@@ -1,6 +1,6 @@
 module github.com/u-root/sidecore
 
-go 1.20
+go 1.24.0
 
 require (
 	github.com/go-git/go-billy/v5 v5.5.0
@@ -10,8 +10,8 @@ require (
 	github.com/u-root/cpu v0.0.0-20231225082904-4284bb8377cf
 	github.com/u-root/u-root v0.11.1-0.20230913033713-004977728a9d
 	github.com/willscott/go-nfs v0.0.2-0.20231226124434-269dbac4154c
-	golang.org/x/crypto v0.17.0
-	golang.org/x/sys v0.15.0
+	golang.org/x/crypto v0.45.0
+	golang.org/x/sys v0.38.0
 )
 
 require (
@@ -34,8 +34,8 @@ require (
 	github.com/yusufpapurcu/wmi v1.2.3 // indirect
 	golang.org/x/exp v0.0.0-20230810033253-352e893a4cad // indirect
 	golang.org/x/mod v0.12.0 // indirect
-	golang.org/x/net v0.17.0 // indirect
+	golang.org/x/net v0.47.0 // indirect
 	golang.org/x/sync v0.3.0 // indirect
-	golang.org/x/term v0.15.0 // indirect
+	golang.org/x/term v0.37.0 // indirect
 	golang.org/x/tools v0.12.0 // indirect
 )
